@@ -1,0 +1,8 @@
+source_doc_id: generic-security-document-set
+source_type: security_reference
+component_candidates: []
+control_candidates: []
+html_max_rows_per_file: 1000
+xlsx_max_rows_per_sheet: 5000
+policy_rules_max_items: 300
+text_chunk_chars: 3000

@@ -1,0 +1,32 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+
+# Logs
+*.log
+01_env/logs/
+
+# Temporary / generated outputs
+temp/
+old_outputs/
+99_archive/
+
+# Large reference data
+00_references/**/raw_total/**
+00_references/**/*.zip
+
+
+# Keep empty folder placeholders
+!.gitkeep

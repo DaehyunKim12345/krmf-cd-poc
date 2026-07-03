@@ -1,0 +1,49 @@
+{
+  "created_at": "2026-07-02T08:41:45",
+  "input_archive": "Windows Server 2022 Security Baseline(1).zip",
+  "output_scope": "AC-2 account management and AC-3 access control subset",
+  "method": {
+    "documentation_xlsx": "Filtered workbook rows from Security Template, Advanced Auditing, and Computer sheets using pre-reviewed AC-2/AC-3 candidate item list.",
+    "policy_rules": "Filtered XML entries whose registry key/value matches AC-2/AC-3 extracted settings.",
+    "gp_reports": "Generated HTML reports containing only AC-2/AC-3 extracted settings.",
+    "gpo_folders": "Created reduced GPO-like folders for Member Server, Domain Controller, and Domain Security with filtered GptTmpl.inf, audit.csv, and generated registry.pol where applicable."
+  },
+  "counts": {
+    "total_items": 81,
+    "ac2_items": 28,
+    "ac3_items": 53,
+    "security_template_items": 50,
+    "advanced_auditing_items": 21,
+    "computer_items": 10,
+    "filtered_policy_rules_entries": 17
+  },
+  "gpo_subset": [
+    {
+      "display_name": "MSFT Windows Server 2022 - Member Server",
+      "source_guid": "{20FAD6FB-7C6D-496E-801C-0434769847FF}",
+      "extracted_folder": "GPOs/Member_Server_AC2_AC3",
+      "filtered_policy_rules_entries": 10,
+      "filtered_audit_rows": 17
+    },
+    {
+      "display_name": "MSFT Windows Server 2022 - Domain Controller",
+      "source_guid": "{E2B8214C-729F-4324-A876-F067E58B740B}",
+      "extracted_folder": "GPOs/Domain_Controller_AC2_AC3",
+      "filtered_policy_rules_entries": 7,
+      "filtered_audit_rows": 21
+    },
+    {
+      "display_name": "MSFT Windows Server 2022 - Domain Security",
+      "source_guid": "{AAC7C960-51D3-4BEE-89BD-7FB10361AA16}",
+      "extracted_folder": "GPOs/Domain_Security_AC2_AC3",
+      "filtered_policy_rules_entries": 0,
+      "filtered_audit_rows": 0
+    }
+  ],
+  "limitations": [
+    "This is an extracted PoC subset, not a Microsoft-issued full baseline package.",
+    "Generated gpreport.html files are filtered reports derived from extracted items, not original Microsoft HTML reports.",
+    "registry.pol files are regenerated from matched PolicyRules entries for the reduced subset; validate before using as importable production GPOs.",
+    "AC-1 is intentionally not included from this baseline because AC-1 is policy/procedure oriented and should come from security operation/account/access management guidelines."
+  ]
+}

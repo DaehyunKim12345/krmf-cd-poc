@@ -1,0 +1,218 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>MSFT Windows Server 2022 - Domain Security_AC2_AC3</title><style>
+    body { font-family: Segoe UI, Arial, sans-serif; margin: 24px; color: #222; }
+    h1 { font-size: 22px; }
+    h2 { margin-top: 28px; border-bottom: 1px solid #ddd; padding-bottom: 6px; }
+    table { border-collapse: collapse; width: 100%; margin-bottom: 24px; }
+    th, td { border: 1px solid #ccc; padding: 6px 8px; vertical-align: top; font-size: 12px; }
+    th { background: #f0f4f8; }
+    .meta { color: #555; margin-bottom: 20px; }
+    .reason { color: #333; }
+    </style></head>
+<body>
+<h1>MSFT Windows Server 2022 - Domain Security_AC2_AC3</h1>
+<div class="meta">
+Source: Microsoft Windows Server 2022 Security Baseline<br>
+Scope: AC-2 account management and AC-3 access control related extracted subset<br>
+Generated: 2026-07-02T08:41:44<br>
+Item count: 19
+</div>
+<table>
+<thead>
+<tr><th>Item ID</th><th>Controls</th><th>Policy Path</th><th>Setting Name</th><th>Member Server</th><th>Domain Controller</th><th>Registry Information</th><th>Mapping Reason</th></tr>
+</thead>
+<tbody>
+
+        <tr>
+          <td>win2022-ac-2-001</td>
+          <td>AC-2</td>
+          <td>Account Lockout</td>
+          <td>Account lockout duration</td>
+          <td>15</td>
+          <td>15</td>
+          <td>Account Lockout Policy security settings are not registry keys. </td>
+          <td class="reason">계정 잠금 기간/임계값/카운터 재설정 기준은 실패한 로그온 시도에 따른 계정 잠금 통제이므로 계정관리(AC-2)의 기술 근거로 사용한다.</td>
+        </tr>
+        <tr>
+          <td>win2022-ac-2-002</td>
+          <td>AC-2</td>
+          <td>Account Lockout</td>
+          <td>Account lockout threshold</td>
+          <td>10</td>
+          <td>10</td>
+          <td>Account Lockout Policy security settings are not registry keys. </td>
+          <td class="reason">계정 잠금 기간/임계값/카운터 재설정 기준은 실패한 로그온 시도에 따른 계정 잠금 통제이므로 계정관리(AC-2)의 기술 근거로 사용한다.</td>
+        </tr>
+        <tr>
+          <td>win2022-ac-2-003</td>
+          <td>AC-2</td>
+          <td>Account Lockout</td>
+          <td>Reset account lockout counter after</td>
+          <td>15</td>
+          <td>15</td>
+          <td>Account Lockout Policy security settings are not registry keys. </td>
+          <td class="reason">계정 잠금 기간/임계값/카운터 재설정 기준은 실패한 로그온 시도에 따른 계정 잠금 통제이므로 계정관리(AC-2)의 기술 근거로 사용한다.</td>
+        </tr>
+        <tr>
+          <td>win2022-ac-2-004</td>
+          <td>AC-2</td>
+          <td>Password Policy</td>
+          <td>Enforce password history</td>
+          <td>24</td>
+          <td>24</td>
+          <td>Password Policy security settings are not registry keys. </td>
+          <td class="reason">암호 이력, 길이, 복잡도, 가역 암호화 금지는 계정 인증정보 관리 기준이므로 계정관리(AC-2)의 기술 근거로 사용한다.</td>
+        </tr>
+        <tr>
+          <td>win2022-ac-2-005</td>
+          <td>AC-2</td>
+          <td>Password Policy</td>
+          <td>Minimum password length</td>
+          <td>14</td>
+          <td>14</td>
+          <td>Password Policy security settings are not registry keys. </td>
+          <td class="reason">암호 이력, 길이, 복잡도, 가역 암호화 금지는 계정 인증정보 관리 기준이므로 계정관리(AC-2)의 기술 근거로 사용한다.</td>
+        </tr>
+        <tr>
+          <td>win2022-ac-2-006</td>
+          <td>AC-2</td>
+          <td>Password Policy</td>
+          <td>Password must meet complexity requirements</td>
+          <td>Enabled</td>
+          <td>Enabled</td>
+          <td>Password Policy security settings are not registry keys. </td>
+          <td class="reason">암호 이력, 길이, 복잡도, 가역 암호화 금지는 계정 인증정보 관리 기준이므로 계정관리(AC-2)의 기술 근거로 사용한다.</td>
+        </tr>
+        <tr>
+          <td>win2022-ac-2-007</td>
+          <td>AC-2</td>
+          <td>Password Policy</td>
+          <td>Store passwords using reversible encryption</td>
+          <td>Disabled</td>
+          <td>Disabled</td>
+          <td>Password Policy security settings are not registry keys. </td>
+          <td class="reason">암호 이력, 길이, 복잡도, 가역 암호화 금지는 계정 인증정보 관리 기준이므로 계정관리(AC-2)의 기술 근거로 사용한다.</td>
+        </tr>
+        <tr>
+          <td>win2022-ac-2-013</td>
+          <td>AC-2</td>
+          <td>Account Logon</td>
+          <td>Audit Credential Validation</td>
+          <td>Success and Failure</td>
+          <td>Failure</td>
+          <td></td>
+          <td class="reason">계정 인증, 계정 생성/변경/삭제, 보안그룹 변경 이벤트를 감사하므로 계정관리(AC-2)의 감사/추적 근거로 사용한다.</td>
+        </tr>
+        <tr>
+          <td>win2022-ac-2-014</td>
+          <td>AC-2</td>
+          <td>Account Logon</td>
+          <td>Audit Kerberos Authentication Service</td>
+          <td></td>
+          <td>Success and Failure</td>
+          <td></td>
+          <td class="reason">계정 인증, 계정 생성/변경/삭제, 보안그룹 변경 이벤트를 감사하므로 계정관리(AC-2)의 감사/추적 근거로 사용한다.</td>
+        </tr>
+        <tr>
+          <td>win2022-ac-2-015</td>
+          <td>AC-2</td>
+          <td>Account Logon</td>
+          <td>Audit Kerberos Service Ticket Operations</td>
+          <td></td>
+          <td>Failure</td>
+          <td></td>
+          <td class="reason">계정 인증, 계정 생성/변경/삭제, 보안그룹 변경 이벤트를 감사하므로 계정관리(AC-2)의 감사/추적 근거로 사용한다.</td>
+        </tr>
+        <tr>
+          <td>win2022-ac-2-016</td>
+          <td>AC-2</td>
+          <td>Account Management</td>
+          <td>Audit Computer Account Management</td>
+          <td></td>
+          <td>Success</td>
+          <td></td>
+          <td class="reason">계정 인증, 계정 생성/변경/삭제, 보안그룹 변경 이벤트를 감사하므로 계정관리(AC-2)의 감사/추적 근거로 사용한다.</td>
+        </tr>
+        <tr>
+          <td>win2022-ac-2-017</td>
+          <td>AC-2</td>
+          <td>Account Management</td>
+          <td>Audit Other Account Management Events</td>
+          <td></td>
+          <td>Success</td>
+          <td></td>
+          <td class="reason">계정 인증, 계정 생성/변경/삭제, 보안그룹 변경 이벤트를 감사하므로 계정관리(AC-2)의 감사/추적 근거로 사용한다.</td>
+        </tr>
+        <tr>
+          <td>win2022-ac-2-018</td>
+          <td>AC-2</td>
+          <td>Account Management</td>
+          <td>Audit Security Group Management</td>
+          <td>Success</td>
+          <td>Success</td>
+          <td></td>
+          <td class="reason">계정 인증, 계정 생성/변경/삭제, 보안그룹 변경 이벤트를 감사하므로 계정관리(AC-2)의 감사/추적 근거로 사용한다.</td>
+        </tr>
+        <tr>
+          <td>win2022-ac-2-019</td>
+          <td>AC-2</td>
+          <td>Account Management</td>
+          <td>Audit User Account Management</td>
+          <td>Success and Failure</td>
+          <td>Success and Failure</td>
+          <td></td>
+          <td class="reason">계정 인증, 계정 생성/변경/삭제, 보안그룹 변경 이벤트를 감사하므로 계정관리(AC-2)의 감사/추적 근거로 사용한다.</td>
+        </tr>
+        <tr>
+          <td>win2022-ac-2-020</td>
+          <td>AC-2</td>
+          <td>Logon/Logoff</td>
+          <td>Audit Account Lockout</td>
+          <td>Failure</td>
+          <td>Failure</td>
+          <td></td>
+          <td class="reason">로그온/로그오프, 계정잠금, 특수 로그온 이벤트는 계정 사용 이력 추적에 해당하므로 AC-2 보조 근거로 사용한다.</td>
+        </tr>
+        <tr>
+          <td>win2022-ac-2-021</td>
+          <td>AC-2</td>
+          <td>Logon/Logoff</td>
+          <td>Audit Group Membership</td>
+          <td>Success</td>
+          <td>Success</td>
+          <td></td>
+          <td class="reason">로그온/로그오프, 계정잠금, 특수 로그온 이벤트는 계정 사용 이력 추적에 해당하므로 AC-2 보조 근거로 사용한다.</td>
+        </tr>
+        <tr>
+          <td>win2022-ac-2-022</td>
+          <td>AC-2</td>
+          <td>Logon/Logoff</td>
+          <td>Audit Logon</td>
+          <td>Success and Failure</td>
+          <td>Success and Failure</td>
+          <td></td>
+          <td class="reason">로그온/로그오프, 계정잠금, 특수 로그온 이벤트는 계정 사용 이력 추적에 해당하므로 AC-2 보조 근거로 사용한다.</td>
+        </tr>
+        <tr>
+          <td>win2022-ac-2-023</td>
+          <td>AC-2</td>
+          <td>Logon/Logoff</td>
+          <td>Audit Other Logon/Logoff Events</td>
+          <td>Success and Failure</td>
+          <td>Success and Failure</td>
+          <td></td>
+          <td class="reason">로그온/로그오프, 계정잠금, 특수 로그온 이벤트는 계정 사용 이력 추적에 해당하므로 AC-2 보조 근거로 사용한다.</td>
+        </tr>
+        <tr>
+          <td>win2022-ac-2-024</td>
+          <td>AC-2</td>
+          <td>Logon/Logoff</td>
+          <td>Audit Special Logon</td>
+          <td>Success</td>
+          <td>Success</td>
+          <td></td>
+          <td class="reason">로그온/로그오프, 계정잠금, 특수 로그온 이벤트는 계정 사용 이력 추적에 해당하므로 AC-2 보조 근거로 사용한다.</td>
+        </tr>
+</tbody>
+</table>
+</body></html>

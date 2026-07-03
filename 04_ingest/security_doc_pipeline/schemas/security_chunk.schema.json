@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SecurityChunk",
+  "type": "object",
+  "required": [
+    "chunk_id",
+    "source_doc_id",
+    "source_file",
+    "source_format",
+    "component_candidates",
+    "control_candidates",
+    "chunk_type",
+    "title",
+    "text",
+    "parser_name"
+  ],
+  "properties": {
+    "chunk_id": {
+      "type": "string"
+    },
+    "source_doc_id": {
+      "type": "string"
+    },
+    "source_file": {
+      "type": "string"
+    },
+    "source_format": {
+      "type": "string"
+    },
+    "source_type": {
+      "type": "string"
+    },
+    "component_candidates": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "control_candidates": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "chunk_type": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "section_path": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "text": {
+      "type": "string"
+    },
+    "raw_fields": {
+      "type": "object"
+    },
+    "evidence_type": {
+      "type": "string"
+    },
+    "parser_name": {
+      "type": "string"
+    },
+    "parser_version": {
+      "type": "string"
+    },
+    "confidence": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "embedding_text": {
+      "type": "string"
+    }
+  }
+}

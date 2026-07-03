@@ -1,0 +1,1769 @@
+{
+  "source_archive": "Windows Server 2022 Security Baseline.zip",
+  "source_workbook": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+  "scope": "K-RMF AC-1~AC-3 mapping candidates extracted from Microsoft Windows Server 2022 Security Baseline",
+  "note": "AC-1 is primarily policy/procedure based; this baseline provides mostly AC-2 and AC-3 technical evidence.",
+  "items": [
+    {
+      "item_id": "win2022-ac-2-001",
+      "related_controls": [
+        "AC-2"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "Account Lockout",
+      "setting_name": "Account lockout duration",
+      "member_server_value": "15",
+      "domain_controller_value": "15",
+      "registry_information": "Account Lockout Policy security settings are not registry keys. ",
+      "supported_on": "",
+      "mapping_reason": "계정 잠금 기간/임계값/카운터 재설정 기준은 실패한 로그온 시도에 따른 계정 잠금 통제이므로 계정관리(AC-2)의 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "account_lockout"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Account lockout duration This security setting determines the number of minutes a locked-out account remains locked out before automatically becoming unlocked. The available range is from 0 minutes through 99,999 minutes. If you set the account lockout duration to 0, the account will be locked out until an administrator explicitly unlocks it. If an account lockout threshold is defined, the account lockout duration must be greater than or equal to"
+    },
+    {
+      "item_id": "win2022-ac-2-002",
+      "related_controls": [
+        "AC-2"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "Account Lockout",
+      "setting_name": "Account lockout threshold",
+      "member_server_value": "10",
+      "domain_controller_value": "10",
+      "registry_information": "Account Lockout Policy security settings are not registry keys. ",
+      "supported_on": "",
+      "mapping_reason": "계정 잠금 기간/임계값/카운터 재설정 기준은 실패한 로그온 시도에 따른 계정 잠금 통제이므로 계정관리(AC-2)의 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "account_lockout"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Account lockout threshold This security setting determines the number of failed logon attempts that causes a user account to be locked out. A locked-out account cannot be used until it is reset by an administrator or until the lockout duration for the account has expired. You can set a value between 0 and 999 failed logon attempts. If you set the value to 0, the account will never be locked out. Failed password attempts against workstations or me"
+    },
+    {
+      "item_id": "win2022-ac-2-003",
+      "related_controls": [
+        "AC-2"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "Account Lockout",
+      "setting_name": "Reset account lockout counter after",
+      "member_server_value": "15",
+      "domain_controller_value": "15",
+      "registry_information": "Account Lockout Policy security settings are not registry keys. ",
+      "supported_on": "",
+      "mapping_reason": "계정 잠금 기간/임계값/카운터 재설정 기준은 실패한 로그온 시도에 따른 계정 잠금 통제이므로 계정관리(AC-2)의 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "account_lockout"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Reset account lockout counter after This security setting determines the number of minutes that must elapse after a failed logon attempt before the failed logon attempt counter is reset to 0 bad logon attempts. The available range is 1 minute to 99,999 minutes. If an account lockout threshold is defined, this reset time must be less than or equal to the Account lockout duration. Default: None, because this policy setting only has meaning when an "
+    },
+    {
+      "item_id": "win2022-ac-2-004",
+      "related_controls": [
+        "AC-2"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "Password Policy",
+      "setting_name": "Enforce password history",
+      "member_server_value": "24",
+      "domain_controller_value": "24",
+      "registry_information": "Password Policy security settings are not registry keys. ",
+      "supported_on": "",
+      "mapping_reason": "암호 이력, 길이, 복잡도, 가역 암호화 금지는 계정 인증정보 관리 기준이므로 계정관리(AC-2)의 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "password_policy"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Enforce password history This security setting determines the number of unique new passwords that have to be associated with a user account before an old password can be reused. The value must be between 0 and 24 passwords. This policy enables administrators to enhance security by ensuring that old passwords are not reused continually. Default: 24 on domain controllers. 0 on stand-alone servers. Note: By default, member computers follow the confi"
+    },
+    {
+      "item_id": "win2022-ac-2-005",
+      "related_controls": [
+        "AC-2"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "Password Policy",
+      "setting_name": "Minimum password length",
+      "member_server_value": "14",
+      "domain_controller_value": "14",
+      "registry_information": "Password Policy security settings are not registry keys. ",
+      "supported_on": "",
+      "mapping_reason": "암호 이력, 길이, 복잡도, 가역 암호화 금지는 계정 인증정보 관리 기준이므로 계정관리(AC-2)의 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "password_policy"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Minimum password length This security setting determines the least number of characters that a password for a user account may contain. You can set a value of between 1 and 14 characters, or you can establish that no password is required by setting the number of characters to 0. Default: 7 on domain controllers. 0 on stand-alone servers. Note: By default, member computers follow the configuration of their domain controllers."
+    },
+    {
+      "item_id": "win2022-ac-2-006",
+      "related_controls": [
+        "AC-2"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "Password Policy",
+      "setting_name": "Password must meet complexity requirements",
+      "member_server_value": "Enabled",
+      "domain_controller_value": "Enabled",
+      "registry_information": "Password Policy security settings are not registry keys. ",
+      "supported_on": "",
+      "mapping_reason": "암호 이력, 길이, 복잡도, 가역 암호화 금지는 계정 인증정보 관리 기준이므로 계정관리(AC-2)의 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "password_policy"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Password must meet complexity requirements This security setting determines whether passwords must meet complexity requirements. If this policy is enabled, passwords must meet the following minimum requirements: Not contain the user's account name or parts of the user's full name that exceed two consecutive characters Be at least six characters in length Contain characters from three of the following four categories: English uppercase characters "
+    },
+    {
+      "item_id": "win2022-ac-2-007",
+      "related_controls": [
+        "AC-2"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "Password Policy",
+      "setting_name": "Store passwords using reversible encryption",
+      "member_server_value": "Disabled",
+      "domain_controller_value": "Disabled",
+      "registry_information": "Password Policy security settings are not registry keys. ",
+      "supported_on": "",
+      "mapping_reason": "암호 이력, 길이, 복잡도, 가역 암호화 금지는 계정 인증정보 관리 기준이므로 계정관리(AC-2)의 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "password_policy"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Store passwords using reversible encryption This security setting determines whether the operating system stores passwords using reversible encryption. This policy provides support for applications that use protocols that require knowledge of the user's password for authentication purposes. Storing passwords using reversible encryption is essentially the same as storing plaintext versions of the passwords. For this reason, this policy should neve"
+    },
+    {
+      "item_id": "win2022-ac-2-008",
+      "related_controls": [
+        "AC-2"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "Security Options",
+      "setting_name": "Accounts: Limit local account use of blank passwords to console logon only",
+      "member_server_value": "Enabled",
+      "domain_controller_value": "Enabled",
+      "registry_information": "MACHINE\\System\\CurrentControlSet\\Control\\Lsa\\LimitBlankPasswordUse",
+      "supported_on": "",
+      "mapping_reason": "로컬/도메인 계정 사용 및 머신 계정 암호 정책과 관련되므로 계정관리(AC-2)의 보조 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "account_security_options"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Accounts: Limit local account use of blank passwords to console logon only This security setting determines whether local accounts that are not password protected can be used to log on from locations other than the physical computer console. If enabled, local accounts that are not password protected will only be able to log on at the computer's keyboard. Default: Enabled. Warning: Computers that are not in physically secure locations should alway"
+    },
+    {
+      "item_id": "win2022-ac-2-009",
+      "related_controls": [
+        "AC-2"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "Security Options",
+      "setting_name": "Domain member: Digitally encrypt or sign secure channel data (always)",
+      "member_server_value": "Enabled",
+      "domain_controller_value": "Enabled",
+      "registry_information": "MACHINE\\System\\CurrentControlSet\\Services\\Netlogon\\Parameters\\RequireSignOrSeal",
+      "supported_on": "",
+      "mapping_reason": "로컬/도메인 계정 사용 및 머신 계정 암호 정책과 관련되므로 계정관리(AC-2)의 보조 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "account_security_options"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Domain member: Digitally encrypt or sign secure channel data (always) This security setting determines whether all secure channel traffic initiated by the domain member must be signed or encrypted. When a computer joins a domain, a computer account is created. After that, when the system starts, it uses the computer account password to create a secure channel with a domain controller for its domain. This secure channel is used to perform operatio"
+    },
+    {
+      "item_id": "win2022-ac-2-010",
+      "related_controls": [
+        "AC-2"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "Security Options",
+      "setting_name": "Domain member: Disable machine account password changes",
+      "member_server_value": "Disabled",
+      "domain_controller_value": "",
+      "registry_information": "MACHINE\\System\\CurrentControlSet\\Services\\Netlogon\\Parameters\\DisablePasswordChange",
+      "supported_on": "",
+      "mapping_reason": "로컬/도메인 계정 사용 및 머신 계정 암호 정책과 관련되므로 계정관리(AC-2)의 보조 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "account_security_options"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Domain member: Disable machine account password changes Determines whether a domain member periodically changes its computer account password. If this setting is enabled, the domain member does not attempt to change its computer account password. If this setting is disabled, the domain member attempts to change its computer account password as specified by the setting for Domain Member: Maximum age for machine account password, which by default i"
+    },
+    {
+      "item_id": "win2022-ac-2-011",
+      "related_controls": [
+        "AC-2"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "Security Options",
+      "setting_name": "Domain member: Maximum machine account password age",
+      "member_server_value": "30",
+      "domain_controller_value": "30",
+      "registry_information": "MACHINE\\System\\CurrentControlSet\\Services\\Netlogon\\Parameters\\MaximumPasswordAge",
+      "supported_on": "",
+      "mapping_reason": "로컬/도메인 계정 사용 및 머신 계정 암호 정책과 관련되므로 계정관리(AC-2)의 보조 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "account_security_options"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Domain member: Maximum machine account password age This security setting determines how often a domain member will attempt to change its computer account password. Default: 30 days. Important This setting applies to Windows 2000 computers, but it is not available through the Security Configuration Manager tools on these computers."
+    },
+    {
+      "item_id": "win2022-ac-2-012",
+      "related_controls": [
+        "AC-2"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "Security Options",
+      "setting_name": "Domain member: Require strong (Windows 2000 or later) session key",
+      "member_server_value": "Enabled",
+      "domain_controller_value": "Enabled",
+      "registry_information": "MACHINE\\System\\CurrentControlSet\\Services\\Netlogon\\Parameters\\RequireStrongKey",
+      "supported_on": "",
+      "mapping_reason": "로컬/도메인 계정 사용 및 머신 계정 암호 정책과 관련되므로 계정관리(AC-2)의 보조 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "account_security_options"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Domain member: Require strong (Windows 2000 or later) session key This security setting determines whether 128-bit key strength is required for encrypted secure channel data. When a computer joins a domain, a computer account is created. After that, when the system starts, it uses the computer account password to create a secure channel with a domain controller within the domain. This secure channel is used to perform operations such as NTLM pass"
+    },
+    {
+      "item_id": "win2022-ac-3-001",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "Security Options",
+      "setting_name": "Interactive logon: Machine inactivity limit",
+      "member_server_value": "900",
+      "domain_controller_value": "900",
+      "registry_information": "MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\InactivityTimeoutSecs",
+      "supported_on": "",
+      "mapping_reason": "대화형 로그온 세션 잠금/해제 행위를 통제하여 접근 유지 및 세션 접근을 제한하므로 AC-3 보조 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "interactive_logon"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Interactive logon: Machine inactivity limit. Windows notices inactivity of a logon session, and if the amount of inactive time exceeds the inactivity limit, then the screen saver will run, locking the session. Default: not enforced."
+    },
+    {
+      "item_id": "win2022-ac-3-002",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "Security Options",
+      "setting_name": "Interactive logon: Smart card removal behavior",
+      "member_server_value": "Lock Workstation",
+      "domain_controller_value": "Lock Workstation",
+      "registry_information": "MACHINE\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\ScRemoveOption",
+      "supported_on": "",
+      "mapping_reason": "대화형 로그온 세션 잠금/해제 행위를 통제하여 접근 유지 및 세션 접근을 제한하므로 AC-3 보조 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "interactive_logon"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Interactive logon: Smart card removal behavior This security setting determines what happens when the smart card for a logged-on user is removed from the smart card reader. The options are: ò No Action ò Lock Workstation ò Force Logoff ò Disconnect if a Remote Desktop Services session If you click Lock Workstation in the Properties dialog box for this policy, the workstation is locked when the smart card is removed, allowing users to leave the ar"
+    },
+    {
+      "item_id": "win2022-ac-3-003",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "Security Options",
+      "setting_name": "Network access: Allow anonymous SID/Name translation",
+      "member_server_value": "Disabled",
+      "domain_controller_value": "Disabled",
+      "registry_information": "Not a registry key",
+      "supported_on": "",
+      "mapping_reason": "익명 접근, SAM 열거, 원격 SAM 호출, 파이프/공유 접근을 제한하는 항목이므로 접근권한 부여 및 접근 제한(AC-3)의 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "network_access"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Network access: Allow anonymous SID/name translation This security setting determines if an anonymous user can request security identifier (SID) attributes for another user. If this policy is enabled, a user with knowledge of an administrator's SID could contact a computer that has this policy enabled and use the SID to get the administrator's name. Default on workstations and member servers: Disabled. Default on domain controllers: Enabled."
+    },
+    {
+      "item_id": "win2022-ac-3-004",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "Security Options",
+      "setting_name": "Network access: Do not allow anonymous enumeration of SAM accounts",
+      "member_server_value": "Enabled",
+      "domain_controller_value": "Enabled",
+      "registry_information": "MACHINE\\System\\CurrentControlSet\\Control\\Lsa\\RestrictAnonymousSAM",
+      "supported_on": "",
+      "mapping_reason": "익명 접근, SAM 열거, 원격 SAM 호출, 파이프/공유 접근을 제한하는 항목이므로 접근권한 부여 및 접근 제한(AC-3)의 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "network_access"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Network access: Do not allow anonymous enumeration of SAM accounts This security setting determines what additional permissions will be granted for anonymous connections to the computer. Windows allows anonymous users to perform certain activities, such as enumerating the names of domain accounts and network shares. This is convenient, for example, when an administrator wants to grant access to users in a trusted domain that does not maintain a r"
+    },
+    {
+      "item_id": "win2022-ac-3-005",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "Security Options",
+      "setting_name": "Network access: Do not allow anonymous enumeration of SAM accounts and shares",
+      "member_server_value": "Enabled",
+      "domain_controller_value": "Enabled",
+      "registry_information": "MACHINE\\System\\CurrentControlSet\\Control\\Lsa\\RestrictAnonymous",
+      "supported_on": "",
+      "mapping_reason": "익명 접근, SAM 열거, 원격 SAM 호출, 파이프/공유 접근을 제한하는 항목이므로 접근권한 부여 및 접근 제한(AC-3)의 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "network_access"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Network access: Do not allow anonymous enumeration of SAM accounts and shares This security setting determines whether anonymous enumeration of SAM accounts and shares is allowed. Windows allows anonymous users to perform certain activities, such as enumerating the names of domain accounts and network shares. This is convenient, for example, when an administrator wants to grant access to users in a trusted domain that does not maintain a reciproc"
+    },
+    {
+      "item_id": "win2022-ac-3-006",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "Security Options",
+      "setting_name": "Network access: Restrict anonymous access to Named Pipes and Shares",
+      "member_server_value": "Enabled",
+      "domain_controller_value": "Enabled",
+      "registry_information": "MACHINE\\System\\CurrentControlSet\\Services\\LanManServer\\Parameters\\RestrictNullSessAccess",
+      "supported_on": "",
+      "mapping_reason": "익명 접근, SAM 열거, 원격 SAM 호출, 파이프/공유 접근을 제한하는 항목이므로 접근권한 부여 및 접근 제한(AC-3)의 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "network_access"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Network access: Restrict anonymous access to Named Pipes and Shares When enabled, this security setting restricts anonymous access to shares and pipes to the settings for: Network access: Named pipes that can be accessed anonymously Network access: Shares that can be accessed anonymously Default: Enabled."
+    },
+    {
+      "item_id": "win2022-ac-3-007",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "Security Options",
+      "setting_name": "Network access: Restrict clients allowed to make remote calls to SAM",
+      "member_server_value": "O:BAG:BAD:(A;;RC;;;BA)",
+      "domain_controller_value": "",
+      "registry_information": "MACHINE\\System\\CurrentControlSet\\Control\\Lsa\\RestrictRemoteSAM",
+      "supported_on": "",
+      "mapping_reason": "익명 접근, SAM 열거, 원격 SAM 호출, 파이프/공유 접근을 제한하는 항목이므로 접근권한 부여 및 접근 제한(AC-3)의 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "network_access"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Network access: Restrict clients allowed to make remote calls to SAM"
+    },
+    {
+      "item_id": "win2022-ac-3-008",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "Security Options",
+      "setting_name": "User Account Control: Admin Approval Mode for the Built-in Administrator account",
+      "member_server_value": "Enabled",
+      "domain_controller_value": "Enabled",
+      "registry_information": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\FilterAdministratorToken",
+      "supported_on": "",
+      "mapping_reason": "관리자 승인 모드와 권한 상승 동작을 제한하는 UAC 정책이므로 관리자 권한 부여/권한 상승 통제(AC-3)의 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "uac"
+      ],
+      "tags": [],
+      "help_text_excerpt": "User Account Control: Admin Approval Mode for the Built-in Administrator account This security setting determines the behavior of Admin Approval mode for the Built-in Administrator account. The options are: ò Enabled: The Built-in Administrator will logon in Admin Approval Mode. By default any operation that requires elevation of privilege will prompt the Consent Admin to choose either Permit or Deny. ò Disabled: The Built-in Administrator will l"
+    },
+    {
+      "item_id": "win2022-ac-3-009",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "Security Options",
+      "setting_name": "User Account Control: Behavior of the elevation prompt for administrators in Admin Approval Mode",
+      "member_server_value": "Prompt for consent on the secure desktop",
+      "domain_controller_value": "Prompt for consent on the secure desktop",
+      "registry_information": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\ConsentPromptBehaviorAdmin",
+      "supported_on": "",
+      "mapping_reason": "관리자 승인 모드와 권한 상승 동작을 제한하는 UAC 정책이므로 관리자 권한 부여/권한 상승 통제(AC-3)의 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "uac"
+      ],
+      "tags": [],
+      "help_text_excerpt": "User Account Control: Behavior of the elevation prompt for administrators in Admin Approval Mode This security setting determines the behavior of the elevation prompt for administrators The options are: ò Prompt for consent: An operation that requires elevation of privilege will prompt the Consent Admin to select either Permit or Deny. If the Consent Admin selects Permit the operation will continue with their highest available privilege. This opt"
+    },
+    {
+      "item_id": "win2022-ac-3-010",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "Security Options",
+      "setting_name": "User Account Control: Behavior of the elevation prompt for standard users",
+      "member_server_value": "Automatically deny elevation requests",
+      "domain_controller_value": "Automatically deny elevation requests",
+      "registry_information": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\ConsentPromptBehaviorUser",
+      "supported_on": "",
+      "mapping_reason": "관리자 승인 모드와 권한 상승 동작을 제한하는 UAC 정책이므로 관리자 권한 부여/권한 상승 통제(AC-3)의 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "uac"
+      ],
+      "tags": [],
+      "help_text_excerpt": "User Account Control: Behavior of the elevation prompt for standard users This security setting determines the behavior of the elevation prompt for standard users The options are: ò Prompt for credentials: An operation that requires elevation of privilege will prompt the user to enter an administrative user name and password. If the user enters valid credentials the operation will continue with the applicable privilege. ò Automatically deny eleva"
+    },
+    {
+      "item_id": "win2022-ac-3-011",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "Security Options",
+      "setting_name": "User Account Control: Detect application installations and prompt for elevation",
+      "member_server_value": "Enabled",
+      "domain_controller_value": "Enabled",
+      "registry_information": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\EnableInstallerDetection",
+      "supported_on": "",
+      "mapping_reason": "관리자 승인 모드와 권한 상승 동작을 제한하는 UAC 정책이므로 관리자 권한 부여/권한 상승 통제(AC-3)의 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "uac"
+      ],
+      "tags": [],
+      "help_text_excerpt": "User Account Control: Detect application installations and prompt for elevation This security setting determines the behavior of application installation detection for the entire system. The options are: ò Enabled: Application installation packages that require an elevation of privilege to install will be heuristically detected and trigger the configured elevation prompt UX. ò Disabled: Enterprises running standard users desktops that leverage de"
+    },
+    {
+      "item_id": "win2022-ac-3-012",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "Security Options",
+      "setting_name": "User Account Control: Only elevate UIAccess applications that are installed in secure locations",
+      "member_server_value": "Enabled",
+      "domain_controller_value": "Enabled",
+      "registry_information": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\EnableSecureUIAPaths",
+      "supported_on": "",
+      "mapping_reason": "관리자 승인 모드와 권한 상승 동작을 제한하는 UAC 정책이므로 관리자 권한 부여/권한 상승 통제(AC-3)의 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "uac"
+      ],
+      "tags": [],
+      "help_text_excerpt": "User Account Control: Only elevate UIAccess applications that are installed in secure locations This security setting will enforce the requirement that applications that request execution with a UIAccess integrity level (via a marking of UIAccess=true in their application manifest), must reside in a secure location on the file system. Secure locations are limited to the following directories: - à\\Program Files\\, including subdirectories - à\\Windo"
+    },
+    {
+      "item_id": "win2022-ac-3-013",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "Security Options",
+      "setting_name": "User Account Control: Run all administrators in Admin Approval Mode",
+      "member_server_value": "Enabled",
+      "domain_controller_value": "Enabled",
+      "registry_information": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\EnableLUA",
+      "supported_on": "",
+      "mapping_reason": "관리자 승인 모드와 권한 상승 동작을 제한하는 UAC 정책이므로 관리자 권한 부여/권한 상승 통제(AC-3)의 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "uac"
+      ],
+      "tags": [],
+      "help_text_excerpt": "User Account Control: Run all users, including administrators, as standard users. This security setting determines the behavior of all UAC policies for the entire system. The options are: ò Enabled: Admin Approval Mode and all other UAC policies are dependent on this option being enabled. Changing this setting requires a system reboot. ò Disabled: Admin Approval Mode user type and all related UAC policies will be disabled. Note: the Security Cent"
+    },
+    {
+      "item_id": "win2022-ac-3-014",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "Security Options",
+      "setting_name": "User Account Control: Virtualize file and registry write failures to per-user locations",
+      "member_server_value": "Enabled",
+      "domain_controller_value": "Enabled",
+      "registry_information": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\EnableVirtualization",
+      "supported_on": "",
+      "mapping_reason": "관리자 승인 모드와 권한 상승 동작을 제한하는 UAC 정책이므로 관리자 권한 부여/권한 상승 통제(AC-3)의 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "uac"
+      ],
+      "tags": [],
+      "help_text_excerpt": "User Account Control: Virtualizes file and registry write failures to per-user locations This security setting enables the redirection of legacy application write failures to defined locations in both the registry and file system. This feature mitigates those applications that historically ran as administrator and wrote runtime application data back to either %ProgramFiles%, %Windir%; %Windir%\\system32 or HKLM\\Software\\.... Virtualization facilit"
+    },
+    {
+      "item_id": "win2022-ac-3-015",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "User Rights Assignments",
+      "setting_name": "Access Credential Manager as a trusted caller",
+      "member_server_value": "No One (blank)",
+      "domain_controller_value": "No One (blank)",
+      "registry_information": "User Rights security settings are not registry keys",
+      "supported_on": "",
+      "mapping_reason": "사용자/그룹별 로그온, 네트워크 접근, 권한 상승, 백업/복원, 소유권 획득 등 권한 할당을 정의하므로 접근권한 부여(AC-3)의 핵심 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "user_rights_assignment"
+      ],
+      "tags": [],
+      "help_text_excerpt": "This setting is used by Credential Manager during Backup/Restore. No accounts should have this privilege, as it is only assigned to Winlogon. Users saved credentials might be compromised if this privilege is given to other entities."
+    },
+    {
+      "item_id": "win2022-ac-3-016",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "User Rights Assignments",
+      "setting_name": "Access this computer from the network",
+      "member_server_value": "Authenticated Users, Administrators",
+      "domain_controller_value": "Authenticated Users, Administrators, ENTERPRISE DOMAIN CONTROLLERS",
+      "registry_information": "User Rights security settings are not registry keys",
+      "supported_on": "",
+      "mapping_reason": "사용자/그룹별 로그온, 네트워크 접근, 권한 상승, 백업/복원, 소유권 획득 등 권한 할당을 정의하므로 접근권한 부여(AC-3)의 핵심 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "user_rights_assignment"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Access this computer from the network This user right determines which users and groups are allowed to connect to the computer over the network. Remote Desktop Services are not affected by this user right. Note: Remote Desktop Services was called Terminal Services in previous versions of Windows Server. Default on workstations and servers: Administrators Backup Operators Users Everyone Default on domain controllers: Administrators Authenticated U"
+    },
+    {
+      "item_id": "win2022-ac-3-017",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "User Rights Assignments",
+      "setting_name": "Act as part of the operating system",
+      "member_server_value": "No One (blank)",
+      "domain_controller_value": "No One (blank)",
+      "registry_information": "User Rights security settings are not registry keys",
+      "supported_on": "",
+      "mapping_reason": "사용자/그룹별 로그온, 네트워크 접근, 권한 상승, 백업/복원, 소유권 획득 등 권한 할당을 정의하므로 접근권한 부여(AC-3)의 핵심 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "user_rights_assignment"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Act as part of the operating system This user right allows a process to impersonate any user without authentication. The process can therefore gain access to the same local resources as that user. Processes that require this privilege should use the LocalSystem account, which already includes this privilege, rather than using a separate user account with this privilege specially assigned. If your organization only uses servers that are members of"
+    },
+    {
+      "item_id": "win2022-ac-3-018",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "User Rights Assignments",
+      "setting_name": "Allow log on locally",
+      "member_server_value": "Administrators",
+      "domain_controller_value": "Administrators",
+      "registry_information": "User Rights security settings are not registry keys",
+      "supported_on": "",
+      "mapping_reason": "사용자/그룹별 로그온, 네트워크 접근, 권한 상승, 백업/복원, 소유권 획득 등 권한 할당을 정의하므로 접근권한 부여(AC-3)의 핵심 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "user_rights_assignment"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Allow log on locally This logon right determines which users can interactively log on to this computer. Logons initiated by pressing CTRL+ALT+DEL sequence on the attached keyboard requires the user to have this logon right. Additionally this logon right may be required by some service or administrative applications that can log on users. If you define this policy for a user or group, you must also give the Administrators group this right. Default"
+    },
+    {
+      "item_id": "win2022-ac-3-019",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "User Rights Assignments",
+      "setting_name": "Allow log on through Remote Desktop Services",
+      "member_server_value": "",
+      "domain_controller_value": "Administrators",
+      "registry_information": "User Rights security settings are not registry keys",
+      "supported_on": "",
+      "mapping_reason": "사용자/그룹별 로그온, 네트워크 접근, 권한 상승, 백업/복원, 소유권 획득 등 권한 할당을 정의하므로 접근권한 부여(AC-3)의 핵심 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "user_rights_assignment"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Allow log on through Remote Desktop Services This security setting determines which users or groups have permission to log on as a Remote Desktop Services client. Default: On workstation and servers: Administrators, Remote Desktop Users. On domain controllers: Administrators. Important This setting does not have any effect on Windows 2000 computers that have not been updated to Service Pack 2."
+    },
+    {
+      "item_id": "win2022-ac-3-020",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "User Rights Assignments",
+      "setting_name": "Back up files and directories",
+      "member_server_value": "Administrators",
+      "domain_controller_value": "Administrators",
+      "registry_information": "User Rights security settings are not registry keys",
+      "supported_on": "",
+      "mapping_reason": "사용자/그룹별 로그온, 네트워크 접근, 권한 상승, 백업/복원, 소유권 획득 등 권한 할당을 정의하므로 접근권한 부여(AC-3)의 핵심 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "user_rights_assignment"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Back up files and directories This user right determines which users can bypass file and directory, registry, and other persistent object permissions for the purposes of backing up the system. Specifically, this user right is similar to granting the following permissions to the user or group in question on all files and folders on the system: Traverse Folder/Execute File List Folder/Read Data Read Attributes Read Extended Attributes Read Permissi"
+    },
+    {
+      "item_id": "win2022-ac-3-021",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "User Rights Assignments",
+      "setting_name": "Create a pagefile",
+      "member_server_value": "Administrators",
+      "domain_controller_value": "Administrators",
+      "registry_information": "User Rights security settings are not registry keys",
+      "supported_on": "",
+      "mapping_reason": "사용자/그룹별 로그온, 네트워크 접근, 권한 상승, 백업/복원, 소유권 획득 등 권한 할당을 정의하므로 접근권한 부여(AC-3)의 핵심 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "user_rights_assignment"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Create a pagefile This user right determines which users and groups can call an internal application programming interface (API) to create and change the size of a page file. This user right is used internally by the operating system and usually does not need to be assigned to any users. For information about how to specify a paging file size for a given drive, see To change the size of the virtual memory paging file. Default: Administrators."
+    },
+    {
+      "item_id": "win2022-ac-3-022",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "User Rights Assignments",
+      "setting_name": "Create a token object",
+      "member_server_value": "No One (blank)",
+      "domain_controller_value": "No One (blank)",
+      "registry_information": "User Rights security settings are not registry keys",
+      "supported_on": "",
+      "mapping_reason": "사용자/그룹별 로그온, 네트워크 접근, 권한 상승, 백업/복원, 소유권 획득 등 권한 할당을 정의하므로 접근권한 부여(AC-3)의 핵심 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "user_rights_assignment"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Create a token object This security setting determines which accounts can be used by processes to create a token that can then be used to get access to any local resources when the process uses an internal application programming interface (API) to create an access token. This user right is used internally by the operating system. Unless it is necessary, do not assign this user right to a user, group, or process other than Local System. Caution A"
+    },
+    {
+      "item_id": "win2022-ac-3-023",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "User Rights Assignments",
+      "setting_name": "Create global objects",
+      "member_server_value": "Administrators, LOCAL SERVICE, NETWORK SERVICE, SERVICE",
+      "domain_controller_value": "Administrators, LOCAL SERVICE, NETWORK SERVICE, SERVICE",
+      "registry_information": "User Rights security settings are not registry keys",
+      "supported_on": "",
+      "mapping_reason": "사용자/그룹별 로그온, 네트워크 접근, 권한 상승, 백업/복원, 소유권 획득 등 권한 할당을 정의하므로 접근권한 부여(AC-3)의 핵심 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "user_rights_assignment"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Create global objects This security setting determines whether users can create global objects that are available to all sessions. Users can still create objects that are specific to their own session if they do not have this user right. Users who can create global objects could affect processes that run under other users' sessions, which could lead to application failure or data corruption. Caution Assigning this user right can be a security ris"
+    },
+    {
+      "item_id": "win2022-ac-3-024",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "User Rights Assignments",
+      "setting_name": "Create permanent shared objects",
+      "member_server_value": "No One (blank)",
+      "domain_controller_value": "No One (blank)",
+      "registry_information": "User Rights security settings are not registry keys",
+      "supported_on": "",
+      "mapping_reason": "사용자/그룹별 로그온, 네트워크 접근, 권한 상승, 백업/복원, 소유권 획득 등 권한 할당을 정의하므로 접근권한 부여(AC-3)의 핵심 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "user_rights_assignment"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Create permanent shared objects This user right determines which accounts can be used by processes to create a directory object using the object manager. This user right is used internally by the operating system and is useful to kernel-mode components that extend the object namespace. Because components that are running in kernel mode already have this user right assigned to them, it is not necessary to specifically assign it. Default: None."
+    },
+    {
+      "item_id": "win2022-ac-3-025",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "User Rights Assignments",
+      "setting_name": "Debug programs",
+      "member_server_value": "Administrators",
+      "domain_controller_value": "Administrators",
+      "registry_information": "User Rights security settings are not registry keys",
+      "supported_on": "",
+      "mapping_reason": "사용자/그룹별 로그온, 네트워크 접근, 권한 상승, 백업/복원, 소유권 획득 등 권한 할당을 정의하므로 접근권한 부여(AC-3)의 핵심 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "user_rights_assignment"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Debug programs This user right determines which users can attach a debugger to any process or to the kernel. Developers who are debugging their own applications do not need to be assigned this user right. Developers who are debugging new system components will need this user right to be able to do so. This user right provides complete access to sensitive and critical operating system components. Caution Assigning this user right can be a security"
+    },
+    {
+      "item_id": "win2022-ac-3-026",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "User Rights Assignments",
+      "setting_name": "Deny access to this computer from the network",
+      "member_server_value": "NT AUTHORITY\\Local account and member of Administrators group",
+      "domain_controller_value": "",
+      "registry_information": "User Rights security settings are not registry keys",
+      "supported_on": "",
+      "mapping_reason": "사용자/그룹별 로그온, 네트워크 접근, 권한 상승, 백업/복원, 소유권 획득 등 권한 할당을 정의하므로 접근권한 부여(AC-3)의 핵심 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "user_rights_assignment"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Deny access to this computer from the network This security setting determines which users are prevented from accessing a computer over the network. This policy setting supersedes the Access this computer from the network policy setting if a user account is subject to both policies. Default: Guest"
+    },
+    {
+      "item_id": "win2022-ac-3-027",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "User Rights Assignments",
+      "setting_name": "Deny log on through Remote Desktop Services",
+      "member_server_value": "NT AUTHORITY\\Local Account",
+      "domain_controller_value": "",
+      "registry_information": "User Rights security settings are not registry keys",
+      "supported_on": "",
+      "mapping_reason": "사용자/그룹별 로그온, 네트워크 접근, 권한 상승, 백업/복원, 소유권 획득 등 권한 할당을 정의하므로 접근권한 부여(AC-3)의 핵심 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "user_rights_assignment"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Deny log on through Remote Desktop Services This security setting determines which users and groups are prohibited from logging on as a Remote Desktop Services client. Default: None. Important This setting does not have any effect on Windows 2000 computers that have not been updated to Service Pack 2."
+    },
+    {
+      "item_id": "win2022-ac-3-028",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "User Rights Assignments",
+      "setting_name": "Enable computer and user accounts to be trusted for delegation",
+      "member_server_value": "No One (blank)",
+      "domain_controller_value": "Administrators",
+      "registry_information": "User Rights security settings are not registry keys",
+      "supported_on": "",
+      "mapping_reason": "사용자/그룹별 로그온, 네트워크 접근, 권한 상승, 백업/복원, 소유권 획득 등 권한 할당을 정의하므로 접근권한 부여(AC-3)의 핵심 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "user_rights_assignment"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Enable computer and user accounts to be trusted for delegation This security setting determines which users can set the Trusted for Delegation setting on a user or computer object. The user or object that is granted this privilege must have write access to the account control flags on the user or computer object. A server process running on a computer (or under a user context) that is trusted for delegation can access resources on another compute"
+    },
+    {
+      "item_id": "win2022-ac-3-029",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "User Rights Assignments",
+      "setting_name": "Force shutdown from a remote system",
+      "member_server_value": "Administrators",
+      "domain_controller_value": "Administrators",
+      "registry_information": "User Rights security settings are not registry keys",
+      "supported_on": "",
+      "mapping_reason": "사용자/그룹별 로그온, 네트워크 접근, 권한 상승, 백업/복원, 소유권 획득 등 권한 할당을 정의하므로 접근권한 부여(AC-3)의 핵심 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "user_rights_assignment"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Force shutdown from a remote system This security setting determines which users are allowed to shut down a computer from a remote location on the network. Misuse of this user right can result in a denial of service. This user right is defined in the Default Domain Controller Group Policy object (GPO) and in the local security policy of workstations and servers. Default: On workstations and servers: Administrators. On domain controllers: Administ"
+    },
+    {
+      "item_id": "win2022-ac-3-030",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "User Rights Assignments",
+      "setting_name": "Impersonate a client after authentication",
+      "member_server_value": "Administrators, SERVICE, Local Service, Network Service",
+      "domain_controller_value": "Administrators, SERVICE, Local Service, Network Service",
+      "registry_information": "User Rights security settings are not registry keys",
+      "supported_on": "",
+      "mapping_reason": "사용자/그룹별 로그온, 네트워크 접근, 권한 상승, 백업/복원, 소유권 획득 등 권한 할당을 정의하므로 접근권한 부여(AC-3)의 핵심 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "user_rights_assignment"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Impersonate a client after authentication Assigning this privilege to a user allows programs running on behalf of that user to impersonate a client. Requiring this user right for this kind of impersonation prevents an unauthorized user from convincing a client to connect (for example, by remote procedure call (RPC) or named pipes) to a service that they have created and then impersonating that client, which can elevate the unauthorized user's per"
+    },
+    {
+      "item_id": "win2022-ac-3-031",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "User Rights Assignments",
+      "setting_name": "Load and unload device drivers",
+      "member_server_value": "Administrators",
+      "domain_controller_value": "Administrators",
+      "registry_information": "User Rights security settings are not registry keys",
+      "supported_on": "",
+      "mapping_reason": "사용자/그룹별 로그온, 네트워크 접근, 권한 상승, 백업/복원, 소유권 획득 등 권한 할당을 정의하므로 접근권한 부여(AC-3)의 핵심 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "user_rights_assignment"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Load and unload device drivers This user right determines which users can dynamically load and unload device drivers or other code in to kernel mode. This user right does not apply to Plug and Play device drivers. It is recommended that you do not assign this privilege to other users. Caution Assigning this user right can be a security risk. Do not assign this user right to any user, group, or process that you do not want to take over the system."
+    },
+    {
+      "item_id": "win2022-ac-3-032",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "User Rights Assignments",
+      "setting_name": "Lock pages in memory",
+      "member_server_value": "No One (blank)",
+      "domain_controller_value": "No One (blank)",
+      "registry_information": "User Rights security settings are not registry keys",
+      "supported_on": "",
+      "mapping_reason": "사용자/그룹별 로그온, 네트워크 접근, 권한 상승, 백업/복원, 소유권 획득 등 권한 할당을 정의하므로 접근권한 부여(AC-3)의 핵심 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "user_rights_assignment"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Lock pages in memory This security setting determines which accounts can use a process to keep data in physical memory, which prevents the system from paging the data to virtual memory on disk. Exercising this privilege could significantly affect system performance by decreasing the amount of available random access memory (RAM). Default: None."
+    },
+    {
+      "item_id": "win2022-ac-3-033",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "User Rights Assignments",
+      "setting_name": "Manage auditing and security log",
+      "member_server_value": "Administrators",
+      "domain_controller_value": "",
+      "registry_information": "User Rights security settings are not registry keys",
+      "supported_on": "",
+      "mapping_reason": "사용자/그룹별 로그온, 네트워크 접근, 권한 상승, 백업/복원, 소유권 획득 등 권한 할당을 정의하므로 접근권한 부여(AC-3)의 핵심 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "user_rights_assignment"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Manage auditing and security log This security setting determines which users can specify object access auditing options for individual resources, such as files, Active Directory objects, and registry keys. This security setting does not allow a user to enable file and object access auditing in general. For such auditing to be enabled, the Audit object access setting in Security Settings\\\\Audit Policies must be configured. You can view audited ev"
+    },
+    {
+      "item_id": "win2022-ac-3-034",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "User Rights Assignments",
+      "setting_name": "Modify firmware environment values",
+      "member_server_value": "Administrators",
+      "domain_controller_value": "Administrators",
+      "registry_information": "User Rights security settings are not registry keys",
+      "supported_on": "",
+      "mapping_reason": "사용자/그룹별 로그온, 네트워크 접근, 권한 상승, 백업/복원, 소유권 획득 등 권한 할당을 정의하므로 접근권한 부여(AC-3)의 핵심 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "user_rights_assignment"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Modify firmware environment values This security setting determines who can modify firmware environment values. Firmware environment variables are settings stored in the nonvolatile RAM of non-x86-based computers. The effect of the setting depends on the processor. On x86-based computers, the only firmware environment value that can be modified by assigning this user right is the Last Known Good Configuration setting, which should only be modifie"
+    },
+    {
+      "item_id": "win2022-ac-3-035",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "User Rights Assignments",
+      "setting_name": "Perform volume maintenance tasks",
+      "member_server_value": "Administrators",
+      "domain_controller_value": "Administrators",
+      "registry_information": "User Rights security settings are not registry keys",
+      "supported_on": "",
+      "mapping_reason": "사용자/그룹별 로그온, 네트워크 접근, 권한 상승, 백업/복원, 소유권 획득 등 권한 할당을 정의하므로 접근권한 부여(AC-3)의 핵심 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "user_rights_assignment"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Perform volume maintenance tasks This security setting determines which users and groups can run maintenance tasks on a volume, such as remote defragmentation. Use caution when assigning this user right. Users with this user right can explore disks and extend files in to memory that contains other data. When the extended files are opened, the user might be able to read and modify the acquired data. Default: Administrators"
+    },
+    {
+      "item_id": "win2022-ac-3-036",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "User Rights Assignments",
+      "setting_name": "Profile single process",
+      "member_server_value": "Administrators",
+      "domain_controller_value": "Administrators",
+      "registry_information": "User Rights security settings are not registry keys",
+      "supported_on": "",
+      "mapping_reason": "사용자/그룹별 로그온, 네트워크 접근, 권한 상승, 백업/복원, 소유권 획득 등 권한 할당을 정의하므로 접근권한 부여(AC-3)의 핵심 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "user_rights_assignment"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Profile single process This security setting determines which users can use performance monitoring tools to monitor the performance of nonsystem processes. Default: Administrators, Power users."
+    },
+    {
+      "item_id": "win2022-ac-3-037",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "User Rights Assignments",
+      "setting_name": "Restore files and directories",
+      "member_server_value": "Administrators",
+      "domain_controller_value": "Administrators",
+      "registry_information": "User Rights security settings are not registry keys",
+      "supported_on": "",
+      "mapping_reason": "사용자/그룹별 로그온, 네트워크 접근, 권한 상승, 백업/복원, 소유권 획득 등 권한 할당을 정의하므로 접근권한 부여(AC-3)의 핵심 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "user_rights_assignment"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Restore files and directories This security setting determines which users can bypass file, directory, registry, and other persistent objects permissions when restoring backed up files and directories, and determines which users can set any valid security principal as the owner of an object. Specifically, this user right is similar to granting the following permissions to the user or group in question on all files and folders on the system: Trave"
+    },
+    {
+      "item_id": "win2022-ac-3-038",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Security Template",
+      "policy_path": "User Rights Assignments",
+      "setting_name": "Take ownership of files or other objects",
+      "member_server_value": "Administrators",
+      "domain_controller_value": "Administrators",
+      "registry_information": "User Rights security settings are not registry keys",
+      "supported_on": "",
+      "mapping_reason": "사용자/그룹별 로그온, 네트워크 접근, 권한 상승, 백업/복원, 소유권 획득 등 권한 할당을 정의하므로 접근권한 부여(AC-3)의 핵심 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "user_rights_assignment"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Take ownership of files or other objects This security setting determines which users can take ownership of any securable object in the system, including Active Directory objects, files and folders, printers, registry keys, processes, and threads. Caution Assigning this user right can be a security risk. Since owners of objects have full control of them, only assign this user right to trusted users. Default: Administrators."
+    },
+    {
+      "item_id": "win2022-ac-2-013",
+      "related_controls": [
+        "AC-2"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Advanced Auditing",
+      "policy_path": "Account Logon",
+      "setting_name": "Audit Credential Validation",
+      "member_server_value": "Success and Failure",
+      "domain_controller_value": "Failure",
+      "registry_information": "",
+      "supported_on": "",
+      "mapping_reason": "계정 인증, 계정 생성/변경/삭제, 보안그룹 변경 이벤트를 감사하므로 계정관리(AC-2)의 감사/추적 근거로 사용한다.",
+      "evidence_type": [
+        "audit_baseline",
+        "account_audit"
+      ],
+      "tags": []
+    },
+    {
+      "item_id": "win2022-ac-2-014",
+      "related_controls": [
+        "AC-2"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Advanced Auditing",
+      "policy_path": "Account Logon",
+      "setting_name": "Audit Kerberos Authentication Service",
+      "member_server_value": "",
+      "domain_controller_value": "Success and Failure",
+      "registry_information": "",
+      "supported_on": "",
+      "mapping_reason": "계정 인증, 계정 생성/변경/삭제, 보안그룹 변경 이벤트를 감사하므로 계정관리(AC-2)의 감사/추적 근거로 사용한다.",
+      "evidence_type": [
+        "audit_baseline",
+        "account_audit"
+      ],
+      "tags": []
+    },
+    {
+      "item_id": "win2022-ac-2-015",
+      "related_controls": [
+        "AC-2"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Advanced Auditing",
+      "policy_path": "Account Logon",
+      "setting_name": "Audit Kerberos Service Ticket Operations",
+      "member_server_value": "",
+      "domain_controller_value": "Failure",
+      "registry_information": "",
+      "supported_on": "",
+      "mapping_reason": "계정 인증, 계정 생성/변경/삭제, 보안그룹 변경 이벤트를 감사하므로 계정관리(AC-2)의 감사/추적 근거로 사용한다.",
+      "evidence_type": [
+        "audit_baseline",
+        "account_audit"
+      ],
+      "tags": []
+    },
+    {
+      "item_id": "win2022-ac-2-016",
+      "related_controls": [
+        "AC-2"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Advanced Auditing",
+      "policy_path": "Account Management",
+      "setting_name": "Audit Computer Account Management",
+      "member_server_value": "",
+      "domain_controller_value": "Success",
+      "registry_information": "",
+      "supported_on": "",
+      "mapping_reason": "계정 인증, 계정 생성/변경/삭제, 보안그룹 변경 이벤트를 감사하므로 계정관리(AC-2)의 감사/추적 근거로 사용한다.",
+      "evidence_type": [
+        "audit_baseline",
+        "account_audit"
+      ],
+      "tags": []
+    },
+    {
+      "item_id": "win2022-ac-2-017",
+      "related_controls": [
+        "AC-2"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Advanced Auditing",
+      "policy_path": "Account Management",
+      "setting_name": "Audit Other Account Management Events",
+      "member_server_value": "",
+      "domain_controller_value": "Success",
+      "registry_information": "",
+      "supported_on": "",
+      "mapping_reason": "계정 인증, 계정 생성/변경/삭제, 보안그룹 변경 이벤트를 감사하므로 계정관리(AC-2)의 감사/추적 근거로 사용한다.",
+      "evidence_type": [
+        "audit_baseline",
+        "account_audit"
+      ],
+      "tags": []
+    },
+    {
+      "item_id": "win2022-ac-2-018",
+      "related_controls": [
+        "AC-2"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Advanced Auditing",
+      "policy_path": "Account Management",
+      "setting_name": "Audit Security Group Management",
+      "member_server_value": "Success",
+      "domain_controller_value": "Success",
+      "registry_information": "",
+      "supported_on": "",
+      "mapping_reason": "계정 인증, 계정 생성/변경/삭제, 보안그룹 변경 이벤트를 감사하므로 계정관리(AC-2)의 감사/추적 근거로 사용한다.",
+      "evidence_type": [
+        "audit_baseline",
+        "account_audit"
+      ],
+      "tags": []
+    },
+    {
+      "item_id": "win2022-ac-2-019",
+      "related_controls": [
+        "AC-2"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Advanced Auditing",
+      "policy_path": "Account Management",
+      "setting_name": "Audit User Account Management",
+      "member_server_value": "Success and Failure",
+      "domain_controller_value": "Success and Failure",
+      "registry_information": "",
+      "supported_on": "",
+      "mapping_reason": "계정 인증, 계정 생성/변경/삭제, 보안그룹 변경 이벤트를 감사하므로 계정관리(AC-2)의 감사/추적 근거로 사용한다.",
+      "evidence_type": [
+        "audit_baseline",
+        "account_audit"
+      ],
+      "tags": []
+    },
+    {
+      "item_id": "win2022-ac-2-020",
+      "related_controls": [
+        "AC-2"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Advanced Auditing",
+      "policy_path": "Logon/Logoff",
+      "setting_name": "Audit Account Lockout",
+      "member_server_value": "Failure",
+      "domain_controller_value": "Failure",
+      "registry_information": "",
+      "supported_on": "",
+      "mapping_reason": "로그온/로그오프, 계정잠금, 특수 로그온 이벤트는 계정 사용 이력 추적에 해당하므로 AC-2 보조 근거로 사용한다.",
+      "evidence_type": [
+        "audit_baseline",
+        "logon_audit"
+      ],
+      "tags": []
+    },
+    {
+      "item_id": "win2022-ac-2-021",
+      "related_controls": [
+        "AC-2"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Advanced Auditing",
+      "policy_path": "Logon/Logoff",
+      "setting_name": "Audit Group Membership",
+      "member_server_value": "Success",
+      "domain_controller_value": "Success",
+      "registry_information": "",
+      "supported_on": "",
+      "mapping_reason": "로그온/로그오프, 계정잠금, 특수 로그온 이벤트는 계정 사용 이력 추적에 해당하므로 AC-2 보조 근거로 사용한다.",
+      "evidence_type": [
+        "audit_baseline",
+        "logon_audit"
+      ],
+      "tags": []
+    },
+    {
+      "item_id": "win2022-ac-2-022",
+      "related_controls": [
+        "AC-2"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Advanced Auditing",
+      "policy_path": "Logon/Logoff",
+      "setting_name": "Audit Logon",
+      "member_server_value": "Success and Failure",
+      "domain_controller_value": "Success and Failure",
+      "registry_information": "",
+      "supported_on": "",
+      "mapping_reason": "로그온/로그오프, 계정잠금, 특수 로그온 이벤트는 계정 사용 이력 추적에 해당하므로 AC-2 보조 근거로 사용한다.",
+      "evidence_type": [
+        "audit_baseline",
+        "logon_audit"
+      ],
+      "tags": []
+    },
+    {
+      "item_id": "win2022-ac-2-023",
+      "related_controls": [
+        "AC-2"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Advanced Auditing",
+      "policy_path": "Logon/Logoff",
+      "setting_name": "Audit Other Logon/Logoff Events",
+      "member_server_value": "Success and Failure",
+      "domain_controller_value": "Success and Failure",
+      "registry_information": "",
+      "supported_on": "",
+      "mapping_reason": "로그온/로그오프, 계정잠금, 특수 로그온 이벤트는 계정 사용 이력 추적에 해당하므로 AC-2 보조 근거로 사용한다.",
+      "evidence_type": [
+        "audit_baseline",
+        "logon_audit"
+      ],
+      "tags": []
+    },
+    {
+      "item_id": "win2022-ac-2-024",
+      "related_controls": [
+        "AC-2"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Advanced Auditing",
+      "policy_path": "Logon/Logoff",
+      "setting_name": "Audit Special Logon",
+      "member_server_value": "Success",
+      "domain_controller_value": "Success",
+      "registry_information": "",
+      "supported_on": "",
+      "mapping_reason": "로그온/로그오프, 계정잠금, 특수 로그온 이벤트는 계정 사용 이력 추적에 해당하므로 AC-2 보조 근거로 사용한다.",
+      "evidence_type": [
+        "audit_baseline",
+        "logon_audit"
+      ],
+      "tags": []
+    },
+    {
+      "item_id": "win2022-ac-3-039",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Advanced Auditing",
+      "policy_path": "Object Access",
+      "setting_name": "Audit Detailed File Share",
+      "member_server_value": "Failure",
+      "domain_controller_value": "Failure",
+      "registry_information": "",
+      "supported_on": "",
+      "mapping_reason": "권한 사용, 객체 접근, 정책 변경 이벤트를 감사하여 접근권한 사용 및 변경 이력을 추적하므로 AC-3 보조 근거로 사용한다.",
+      "evidence_type": [
+        "audit_baseline",
+        "access_audit"
+      ],
+      "tags": []
+    },
+    {
+      "item_id": "win2022-ac-3-040",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Advanced Auditing",
+      "policy_path": "Object Access",
+      "setting_name": "Audit File Share",
+      "member_server_value": "Success and Failure",
+      "domain_controller_value": "Success and Failure",
+      "registry_information": "",
+      "supported_on": "",
+      "mapping_reason": "권한 사용, 객체 접근, 정책 변경 이벤트를 감사하여 접근권한 사용 및 변경 이력을 추적하므로 AC-3 보조 근거로 사용한다.",
+      "evidence_type": [
+        "audit_baseline",
+        "access_audit"
+      ],
+      "tags": []
+    },
+    {
+      "item_id": "win2022-ac-3-041",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Advanced Auditing",
+      "policy_path": "Object Access",
+      "setting_name": "Audit Other Object Access Events",
+      "member_server_value": "Success and Failure",
+      "domain_controller_value": "Success and Failure",
+      "registry_information": "",
+      "supported_on": "",
+      "mapping_reason": "권한 사용, 객체 접근, 정책 변경 이벤트를 감사하여 접근권한 사용 및 변경 이력을 추적하므로 AC-3 보조 근거로 사용한다.",
+      "evidence_type": [
+        "audit_baseline",
+        "access_audit"
+      ],
+      "tags": []
+    },
+    {
+      "item_id": "win2022-ac-3-042",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Advanced Auditing",
+      "policy_path": "Object Access",
+      "setting_name": "Audit Removable Storage",
+      "member_server_value": "Success and Failure",
+      "domain_controller_value": "Success and Failure",
+      "registry_information": "",
+      "supported_on": "",
+      "mapping_reason": "권한 사용, 객체 접근, 정책 변경 이벤트를 감사하여 접근권한 사용 및 변경 이력을 추적하므로 AC-3 보조 근거로 사용한다.",
+      "evidence_type": [
+        "audit_baseline",
+        "access_audit"
+      ],
+      "tags": []
+    },
+    {
+      "item_id": "win2022-ac-3-043",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Advanced Auditing",
+      "policy_path": "Policy Change",
+      "setting_name": "Audit Audit Policy Change",
+      "member_server_value": "Success",
+      "domain_controller_value": "Success",
+      "registry_information": "",
+      "supported_on": "",
+      "mapping_reason": "권한 사용, 객체 접근, 정책 변경 이벤트를 감사하여 접근권한 사용 및 변경 이력을 추적하므로 AC-3 보조 근거로 사용한다.",
+      "evidence_type": [
+        "audit_baseline",
+        "access_audit"
+      ],
+      "tags": []
+    },
+    {
+      "item_id": "win2022-ac-3-044",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Advanced Auditing",
+      "policy_path": "Policy Change",
+      "setting_name": "Audit Authentication Policy Change",
+      "member_server_value": "Success",
+      "domain_controller_value": "Success",
+      "registry_information": "",
+      "supported_on": "",
+      "mapping_reason": "권한 사용, 객체 접근, 정책 변경 이벤트를 감사하여 접근권한 사용 및 변경 이력을 추적하므로 AC-3 보조 근거로 사용한다.",
+      "evidence_type": [
+        "audit_baseline",
+        "access_audit"
+      ],
+      "tags": []
+    },
+    {
+      "item_id": "win2022-ac-3-045",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Advanced Auditing",
+      "policy_path": "Policy Change",
+      "setting_name": "Audit MPSSVC Rule-Level Policy Change",
+      "member_server_value": "Success and Failure",
+      "domain_controller_value": "Success and Failure",
+      "registry_information": "",
+      "supported_on": "",
+      "mapping_reason": "권한 사용, 객체 접근, 정책 변경 이벤트를 감사하여 접근권한 사용 및 변경 이력을 추적하므로 AC-3 보조 근거로 사용한다.",
+      "evidence_type": [
+        "audit_baseline",
+        "access_audit"
+      ],
+      "tags": []
+    },
+    {
+      "item_id": "win2022-ac-3-046",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Advanced Auditing",
+      "policy_path": "Policy Change",
+      "setting_name": "Audit Other Policy Change Events",
+      "member_server_value": "Failure",
+      "domain_controller_value": "Failure",
+      "registry_information": "",
+      "supported_on": "",
+      "mapping_reason": "권한 사용, 객체 접근, 정책 변경 이벤트를 감사하여 접근권한 사용 및 변경 이력을 추적하므로 AC-3 보조 근거로 사용한다.",
+      "evidence_type": [
+        "audit_baseline",
+        "access_audit"
+      ],
+      "tags": []
+    },
+    {
+      "item_id": "win2022-ac-3-047",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Advanced Auditing",
+      "policy_path": "Privilege Use",
+      "setting_name": "Audit Sensitive Privilege Use",
+      "member_server_value": "Success and Failure",
+      "domain_controller_value": "Success and Failure",
+      "registry_information": "",
+      "supported_on": "",
+      "mapping_reason": "권한 사용, 객체 접근, 정책 변경 이벤트를 감사하여 접근권한 사용 및 변경 이력을 추적하므로 AC-3 보조 근거로 사용한다.",
+      "evidence_type": [
+        "audit_baseline",
+        "access_audit"
+      ],
+      "tags": []
+    },
+    {
+      "item_id": "win2022-ac-2-025",
+      "related_controls": [
+        "AC-2"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Computer",
+      "policy_path": "LAPS",
+      "setting_name": "Enable local admin password management",
+      "member_server_value": "Enabled",
+      "domain_controller_value": "",
+      "registry_information": "HKLM\\Software\\Policies\\Microsoft Services\\AdmPwd!AdmPwdEnabled",
+      "supported_on": "At least Microsoft Windows Vista or Windows Server 2003 family",
+      "mapping_reason": "로컬 관리자 계정 암호 관리 및 만료 정책을 적용하므로 관리자 계정관리(AC-2)의 기술 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "laps"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Enables management of password for local administrator accountIf you enable this setting local administrator password is managedIf you disable or not configure this setting local administrator password is NOT managed"
+    },
+    {
+      "item_id": "win2022-ac-3-048",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Computer",
+      "policy_path": "MS Security Guide",
+      "setting_name": "Apply UAC restrictions to local accounts on network logons",
+      "member_server_value": "Enabled",
+      "domain_controller_value": "",
+      "registry_information": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System!LocalAccountTokenFilterPolicy",
+      "supported_on": "At least Windows Vista",
+      "mapping_reason": "네트워크 로그온 시 로컬 계정에 UAC 제한을 적용하여 원격 접근권한을 제한하므로 AC-3 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "uac_network_logon"
+      ],
+      "tags": [],
+      "help_text_excerpt": "This setting controls whether local accounts can be used for remote administration via network logon (e.g. NET USE connecting to C$ etc.). Local accounts are at high risk for credential theft when the same account and password is configured on multiple systems. Enabling this policy significantly reduces that risk.Enabled (recommended): Applies UAC token-filtering to local accounts on network logons. Membership in powerful group such as Administra"
+    },
+    {
+      "item_id": "win2022-ac-2-026",
+      "related_controls": [
+        "AC-2"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Computer",
+      "policy_path": "Network\\Lanman Workstation",
+      "setting_name": "Enable insecure guest logons",
+      "member_server_value": "Disabled",
+      "domain_controller_value": "Disabled",
+      "registry_information": "HKLM\\Software\\Policies\\Microsoft\\Windows\\LanmanWorkstation!AllowInsecureGuestAuth",
+      "supported_on": "At least Windows Server 2016 Windows 10",
+      "mapping_reason": "안전하지 않은 Guest 로그온을 비활성화하여 Guest 계정/익명성 계정 사용을 제한하므로 AC-2 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "guest_logon"
+      ],
+      "tags": [],
+      "help_text_excerpt": "This policy setting determines if the SMB client will allow insecure guest logons to an SMB server.If you enable this policy setting or if you do not configure this policy setting the SMB client will allow insecure guest logons.If you disable this policy setting the SMB client will reject insecure guest logons.Insecure guest logons are used by file servers to allow unauthenticated access to shared folders. While uncommon in an enterprise environm"
+    },
+    {
+      "item_id": "win2022-ac-3-049",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Computer",
+      "policy_path": "System\\Credentials Delegation",
+      "setting_name": "Encryption Oracle Remediation",
+      "member_server_value": "Force Updated Clients",
+      "domain_controller_value": "Force Updated Clients",
+      "registry_information": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\CredSSP\\Parameters!AllowEncryptionOracle",
+      "supported_on": "At least Windows Vista",
+      "mapping_reason": "원격 호스트에 대한 자격증명 위임 동작을 제한/보호하여 원격 접근권한 사용을 통제하므로 AC-3 보조 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "credential_delegation"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Encryption Oracle RemediationThis policy setting applies to applications using the CredSSP component (for example: Remote Desktop Connection).Some versions of the CredSSP protocol are vulnerable to an encryption oracle attack against the client. This policy controls compatibility with vulnerable clients and servers. This policy allows you to set the level of protection desired for the encryption oracle vulnerability.If you enable this policy sett"
+    },
+    {
+      "item_id": "win2022-ac-3-050",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Computer",
+      "policy_path": "System\\Credentials Delegation",
+      "setting_name": "Remote host allows delegation of non-exportable credentials",
+      "member_server_value": "Enabled",
+      "domain_controller_value": "Enabled",
+      "registry_information": "HKLM\\Software\\Policies\\Microsoft\\Windows\\CredentialsDelegation!AllowProtectedCreds",
+      "supported_on": "At least Windows Server 2016 Windows 10 Version 1703",
+      "mapping_reason": "원격 호스트에 대한 자격증명 위임 동작을 제한/보호하여 원격 접근권한 사용을 통제하므로 AC-3 보조 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "credential_delegation"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Remote host allows delegation of non-exportable credentialsWhen using credential delegation devices provide an exportable version of credentials to the remote host. This exposes users to the risk of credential theft from attackers on the remote host.If you enable this policy setting the host supports Restricted Admin or Remote Credential Guard mode.If you disable or do not configure this policy setting Restricted Administration and Remote Credent"
+    },
+    {
+      "item_id": "win2022-ac-2-027",
+      "related_controls": [
+        "AC-2"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Computer",
+      "policy_path": "System\\Logon",
+      "setting_name": "Enumerate local users on domain-joined computers",
+      "member_server_value": "Disabled",
+      "domain_controller_value": "",
+      "registry_information": "HKLM\\Software\\Policies\\Microsoft\\Windows\\System!EnumerateLocalUsers",
+      "supported_on": "At least Windows Server 2012 Windows 8 or Windows RT",
+      "mapping_reason": "도메인 가입 컴퓨터에서 로컬 사용자 열거를 제한하여 계정 노출을 줄이므로 AC-2 보조 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "account_enumeration"
+      ],
+      "tags": [],
+      "help_text_excerpt": "This policy setting allows local users to be enumerated on domain-joined computers. If you enable this policy setting Logon UI will enumerate all local users on domain-joined computers.If you disable or do not configure this policy setting the Logon UI will not enumerate local users on domain-joined computers."
+    },
+    {
+      "item_id": "win2022-ac-3-051",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Computer",
+      "policy_path": "Windows Components\\Remote Desktop Services\\Remote Desktop Session Host\\Security",
+      "setting_name": "Always prompt for password upon connection",
+      "member_server_value": "Enabled",
+      "domain_controller_value": "Enabled",
+      "registry_information": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows NT\\Terminal Services!fPromptForPassword",
+      "supported_on": "At least Windows Server 2003 operating systems or Windows XP Professional",
+      "mapping_reason": "RDP 연결 시 암호 요구, 보안 RPC, 암호화 수준을 설정하여 원격 접근권한 사용을 제한하므로 AC-3 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "rdp_access"
+      ],
+      "tags": [],
+      "help_text_excerpt": "This policy setting specifies whether Remote Desktop Services always prompts the client for a password upon connection.You can use this setting to enforce a password prompt for users logging on to Remote Desktop Services even if they already provided the password in the Remote Desktop Connection client.By default Remote Desktop Services allows users to automatically log on by entering a password in the Remote Desktop Connection client.If you enab"
+    },
+    {
+      "item_id": "win2022-ac-3-052",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Computer",
+      "policy_path": "Windows Components\\Remote Desktop Services\\Remote Desktop Session Host\\Security",
+      "setting_name": "Require secure RPC communication",
+      "member_server_value": "Enabled",
+      "domain_controller_value": "Enabled",
+      "registry_information": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows NT\\Terminal Services!fEncryptRPCTraffic",
+      "supported_on": "At least Windows Server 2003",
+      "mapping_reason": "RDP 연결 시 암호 요구, 보안 RPC, 암호화 수준을 설정하여 원격 접근권한 사용을 제한하므로 AC-3 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "rdp_access"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Specifies whether a Remote Desktop Session Host server requires secure RPC communication with all clients or allows unsecured communication.You can use this setting to strengthen the security of RPC communication with clients by allowing only authenticated and encrypted requests.If the status is set to Enabled Remote Desktop Services accepts requests from RPC clients that support secure requests and does not allow unsecured communication with unt"
+    },
+    {
+      "item_id": "win2022-ac-3-053",
+      "related_controls": [
+        "AC-3"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Computer",
+      "policy_path": "Windows Components\\Remote Desktop Services\\Remote Desktop Session Host\\Security",
+      "setting_name": "Set client connection encryption level",
+      "member_server_value": "High Level",
+      "domain_controller_value": "High Level",
+      "registry_information": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows NT\\Terminal Services!MinEncryptionLevel",
+      "supported_on": "At least Windows Server 2003 operating systems or Windows XP Professional",
+      "mapping_reason": "RDP 연결 시 암호 요구, 보안 RPC, 암호화 수준을 설정하여 원격 접근권한 사용을 제한하므로 AC-3 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "rdp_access"
+      ],
+      "tags": [],
+      "help_text_excerpt": "Specifies whether to require the use of a specific encryption level to secure communications between client computers and RD Session Host servers during Remote Desktop Protocol (RDP) connections. This policy only applies when you are using native RDP encryption. However native RDP encryption (as opposed to SSL encryption) is not recommended. This policy does not apply to SSL encryption.If you enable this policy setting all communications between "
+    },
+    {
+      "item_id": "win2022-ac-2-028",
+      "related_controls": [
+        "AC-2"
+      ],
+      "source": "Microsoft Windows Server 2022 Security Baseline",
+      "source_file": "FINAL-MS Security Baseline Windows Server 2022.xlsx",
+      "source_sheet": "Computer",
+      "policy_path": "Windows Components\\Windows Remote Management (WinRM)\\WinRM Service",
+      "setting_name": "Disallow WinRM from storing RunAs credentials",
+      "member_server_value": "Enabled",
+      "domain_controller_value": "Enabled",
+      "registry_information": "HKLM\\Software\\Policies\\Microsoft\\Windows\\WinRM\\Service!DisableRunAs",
+      "supported_on": "At least Windows Vista",
+      "mapping_reason": "WinRM이 RunAs 자격증명을 저장하지 못하게 하여 계정 인증정보 노출을 줄이므로 AC-2 보조 근거로 사용한다.",
+      "evidence_type": [
+        "technical_setting",
+        "credentials"
+      ],
+      "tags": [],
+      "help_text_excerpt": "This policy setting allows you to manage whether the Windows Remote Management (WinRM) service will not allow RunAs credentials to be stored for any plug-ins.If you enable this policy setting the WinRM service will not allow the RunAsUser or RunAsPassword configuration values to be set for any plug-ins. If a plug-in has already set the RunAsUser and RunAsPassword configuration values the RunAsPassword configuration value will be erased from the c"
+    }
+  ]
+}

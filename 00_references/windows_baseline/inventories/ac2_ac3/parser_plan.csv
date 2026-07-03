@@ -1,0 +1,11 @@
+﻿priority,parser,file_count,status,meaning
+1,XlsxBaselineParser,1,implemented,Converts source files into common SecurityChunk records
+2,GpReportHtmlParser,7,implemented,Converts source files into common SecurityChunk records
+3,CsvParser,3,implemented,Converts source files into common SecurityChunk records
+3,SecurityTemplateInfParser,3,implemented,Converts source files into common SecurityChunk records
+4,PolicyRulesParser,1,implemented,Converts source files into common SecurityChunk records
+5,RegistryPolParserStub,3,implemented_stub,Converts source files into common SecurityChunk records
+6,GpoCommentParser,2,implemented,Converts source files into common SecurityChunk records
+6,JsonManifestParser,1,implemented,Converts source files into common SecurityChunk records
+6,MarkdownParser,1,implemented,Converts source files into common SecurityChunk records
+6,XmlMetadataParser,6,implemented,Converts source files into common SecurityChunk records

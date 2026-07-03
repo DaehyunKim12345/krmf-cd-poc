@@ -1,0 +1,11 @@
+source_doc_id: windows-server-2022-ac2-ac3-baseline-extracted
+source_type: security_baseline
+component_candidates:
+  - Windows Server 2022
+control_candidates:
+  - AC-2
+  - AC-3
+html_max_rows_per_file: 1000
+xlsx_max_rows_per_sheet: 5000
+policy_rules_max_items: 300
+text_chunk_chars: 3000
